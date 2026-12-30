@@ -31,6 +31,10 @@ Practical gotchas met while rendering animated SVG artwork (with native SMIL ani
 - Express all timing in seconds (`frame / fps`), never in frames, so a 60 fps composition is the same film as the 30 fps one. Register both, or render with `--fps 60 --duration <2×frames>`.
 - QA scripts must read the real fps (`ffprobe r_frame_rate`) instead of assuming 30, and freeze thresholds should be in seconds.
 
+## Stills and parallel renders
+
+- For many stills (thumbnails, contact frames, image sets), bundle once (`npx remotion bundle`) and render every still from that bundle with `--bundle-dir`/`serveUrl`, or write one script that renders them all. Launching many `remotion still` commands in parallel re-bundles each time and fills the log with webpack cache warnings.
+
 ## Performance
 
 - Unmount assets that are off screen; large inline SVGs (hundreds of KB) are costly per render tab.
@@ -47,4 +51,4 @@ Practical gotchas met while rendering animated SVG artwork (with native SMIL ani
 ## Encoding
 
 - H.264, `yuv420p`, CRF ~16–18 for masters, muted unless audio is intentional.
-- Remotion bundles a stripped-down ffmpeg; it can extract frames but may lack filters (tile, palettegen). Build contact sheets and GIFs with headless Chrome or Python if needed.
+- Remotion bundles a stripped-down ffmpeg; it can extract frames but lacks filters such as `fps`, `tile` and `palettegen`, and needs its own library path (`scripts/env.sh` sets it up). Build contact sheets with the scripts here. For GIF previews let Remotion render them: `npx remotion render src/index.ts <id> out/clip.gif --codec=gif --frames=120-240 --every-nth-frame=2 --scale=0.4`.

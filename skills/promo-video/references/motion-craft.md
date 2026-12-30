@@ -22,7 +22,8 @@ Treat the camera as a physical object with position, zoom and velocity, not as a
 - **Continuity within a shot**: interpolate position with C1-continuous curves (cubic Hermite / Catmull-Rom without overshoot) so velocity is continuous across keys. `assets/rig.ts` does this.
 - **Zoom in log space**: equal steps of `log(zoom)` feel uniform; linear zoom feels like it accelerates.
 - **Start and end mid-move** when a shot is cut out of a longer motion (`vIn`/`vOut` in the rig). Not every shot begins from rest.
-- **Speed budget**: keep the frame centre under ~12 px/frame at 30 fps (≈6 at 60 fps) unless a fast move is a deliberate punch. Plan big distances as a pull-back, travel at a wide zoom, then push in — instead of panning at high zoom.
+- **Speed budget**: keep the frame centre under ~12 px/frame at 30 fps (≈6 at 60 fps) unless a fast move is a deliberate punch. Detailed artwork (windows, tiny props) strobes first; flat diagrams with large shapes tolerate somewhat more (~15). Plan big distances as a pull-back, travel at a wide zoom, then push in — instead of panning at high zoom.
+- **Deliberately frantic motion** (an endless scroll, a whip pan): keep the per-frame step under half the spacing of repeating elements (cards, rows, windows), or the eye reads them as running backwards; check with a frame strip at the peak speed. A short temporal-blur sample at the fastest frames tells you whether it reads as speed or as strobing.
 - **Motivation**: the camera moves because it follows something (a boat, a growing building, a lot that matters) or reveals something. If you can't say why it moves, hold.
 - **Stillness is contrast**: brief holds make the moves read. Don't animate every second.
 
@@ -60,6 +61,8 @@ What to avoid: fades through an empty background, mask wipes that reveal a flat 
 - Vary entrances to suit each moment (settled from frame 0, cut in with the scene, set down word by word, typed with a caret). One identical clip-up reveal for every line is a template smell.
 - Exits must complete before the next shot: a clipped line leaving a sliver of glyphs for a frame or two looks like a glitch in stills. Fade while clipping.
 - Never let outgoing and incoming headlines overlap.
+- Text over a background that changes brightness (night → day): flip its colour in ~0.1 s at the moment the background passes mid-grey. A slow colour mix crosses the background's own value and goes grey-on-grey for half a second.
+- An object that turns into a different-looking one in place (a white card becoming a dark card) should be revealed: the new one is there at once and the old one fades off it in ~0.2 s. A slow two-way crossfade reads as grey mush.
 - Text stays out of platform overlay zones (see `platforms.md`); art may extend there.
 
 ## 7. Composition in vertical formats
@@ -67,6 +70,7 @@ What to avoid: fades through an empty background, mask wipes that reveal a flat 
 Wide artwork in a 4:5 or 3:4 frame is the recurring composition problem.
 
 - Don't park a thin strip in the middle with empty bands above and below. Crop in on the busy part, run the strip corner to corner, or let it bleed off an edge, and give the type the upper third.
+- When a wide horizontal subject (a workflow, a timeline) must be seen whole, use the empty half for a second storytelling element that belongs to the same moment: a live log, the data card currently travelling, a score panel. Empty dark bands read as unfinished.
 - Alternate immersive crops with one or two wides; wides should still fill the frame.
 - The first frame doubles as autoplay frame and thumbnail: make it compelling on its own (large subject, hook visible within a few frames, motion already started).
 - The last frame should be something a viewer would happily pause on: large, alive, with the name readable for at least 2–3 s.

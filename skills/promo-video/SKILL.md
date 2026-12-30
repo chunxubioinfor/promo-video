@@ -17,10 +17,13 @@ Taste mismatches waste whole rounds. Before writing code:
 - Look for saved preferences from earlier projects (memory files, notes in a previous video project) and reuse them instead of re-asking.
 - Ask for references or a quick choice between concrete directions (cozy indie trailer / editorial design film / developer-first launch …). Offer visual options, not abstract adjectives.
 - Write down what they explicitly like and dislike as you go. This list is sacred across rounds (see §7).
+- Pin the delivery format in your plan, so nothing gets designed for the wrong frame. State it in your first reply, even one that mostly asks questions. Defaults when they don't say: LinkedIn feed → 4:5 at 1080×1350, ~15–25 s, H.264, silent-first, a 60 fps master plus 30 fps; Xiaohongshu → 3:4 at 1080×1440 images; Reels/Shorts → 9:16 at 1080×1920 (`references/platforms.md`).
 
 ## 2. Study the real assets
 
-Read the project's README, run its tools, open its artwork. Use the person's real data and the real art everywhere; generic stand-in visuals read as fake instantly. Inventory what can move on its own (vehicles, particles, construction, seasonal changes) and where interesting subjects sit — those become camera targets. Verify every claim you plan to put on screen against the repo.
+Read the project's README, run its tools, open its artwork. Use the person's real data and the real art everywhere; generic stand-in visuals read as fake instantly. Inventory what can move on its own (vehicles, particles, construction, seasonal changes) and where interesting subjects sit — those become camera targets. Verify every claim you plan to put on screen against the repo (e.g. say "open source" only if there is a LICENSE file, and don't say "free" when running it needs paid APIs or services).
+
+Real data can leak: scrub API keys, tokens, credential IDs and email addresses from anything that reaches the screen (keep raw exports out of git, and make your data build fail if such strings slip through). When the product shows other people's content (job posts, users, companies), use clearly fictional but plausible samples rather than real names with invented details. Draw generic icons instead of third-party logos and trademarks; naming a tool the project is built with in plain text is fine.
 
 ## 3. Build shared groundwork first
 
@@ -33,7 +36,7 @@ Before any film, build the pieces every concept will need, in one place, with te
 - Geometry that links data to pictures when the project has it (e.g. "this data point is this building"), which unlocks the best transformations and match cuts.
 - The QA scripts (`scripts/`): contact sheets, consecutive-frame strips, blank/freeze checks, camera-velocity plots.
 
-Keep each concept in its own folder and composition, register compositions centrally so parallel workers never edit the same files, and never modify a previous version — the person will want to compare.
+Project layout that scales to several films and parallel workers: shared components in `src/shared/` (read-only for film work), one folder per concept (`src/A/`, `src/B/` …) with its own `meta.ts` (duration in seconds), and every composition — including a `-60` twin per film — registered once in `Root.tsx` during groundwork, so concept work never edits a shared file. Each film exports its camera as `__cams`/`__meta` for `scripts/camera_dump.mjs` (format in `references/qa-checklist.md`). Never modify a previous version — the person will want to compare.
 
 ## 4. Prove the motion with a short study
 
@@ -61,7 +64,18 @@ When feedback arrives:
 
 ## 8. Social images
 
-Carousels often outperform video on image-first platforms. Keep them simple: show the real work whole and large, minimal text, a calm consistent layout, one or two subjects per image. Platform specifics and what reviewers reliably reject (partial crops, gimmicky "flying pieces", dense infographics) are in `references/platforms.md`.
+Carousels often outperform video on image-first platforms, and people judge them in a glance, so restraint wins. A recipe that reviewers accepted after rejecting several busier sets:
+
+- **Cover**: explain by juxtaposition, with no headline needed — the familiar input next to what it becomes (e.g. a contribution graph above the whole city it turns into), aligned so the link is obvious. No arrows, flying pieces or stamps.
+- **Then 3–5 pages, each showing one or two subjects whole and large** — the complete artwork or screen, never a partial crop that hides what makes it special. Wide subjects fit two per tall page. Each subject sits on its own background colour extended to the page edge.
+- **Text**: at most one short title per image or a small label in one consistent corner. No feature lists, step diagrams, captions under every element, or small print; the post text explains.
+- **Only one artwork?** Make a shorter set (cover + 2–3 pages) from real variants: run the project's tool on other data, seasons or themes, or show the same piece at a different moment of its animation. Don't pad the set with how-to, install-command or feature pages, or with zoomed crops of the one image. A wide strip spans the full page width (≥ ~85%), not a small card in a big margin.
+- **Render the real assets crisply** (vector or full-resolution captures, never upscaled screenshots), and check every page at phone size (~400 px wide) before delivering.
+- **Work in one pass**: one HTML/SVG template for all pages, one script that renders them all, one grid image to review the whole set at once. Fixing pages one render at a time burns the session.
+- **Pages as SVG first**: write each page as a standalone 1080×1440 SVG that inlines the real artwork at its full viewBox. That file is already a deliverable (it opens in any browser) and converts to PNG with headless Chrome when one is available (`scripts/capture_page.mjs`). Don't spend turns hunting for converters; if none exists, deliver the SVGs and say how to export them.
+- No links or URLs in images on platforms that discourage them (Xiaohongshu).
+
+More detail and the full list of rejected patterns are in `references/platforms.md`.
 
 ## 9. Post copy
 

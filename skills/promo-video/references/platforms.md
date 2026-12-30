@@ -31,6 +31,7 @@ What they rejected:
 - Collages where cards overlap and cover each other.
 - Gimmicks on stills (pieces "flying" from input to output).
 - Dense infographics, step lists and lots of small text.
+- Padding pages: "how it works", install commands or feature lists dressed up as slides, and zoomed crops used to stretch one artwork into five pages. With a single artwork, make fewer pages from real variants (other data, seasons, themes, animation moments).
 - Big hero headlines stacked on top of busy art.
 
 Xiaohongshu specifics: 3:4 at 1080×1440; no URLs or GitHub links in images (readers search by name instead); fewer, stronger pages over many; preview the carousel in the app before posting.

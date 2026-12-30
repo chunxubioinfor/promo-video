@@ -65,7 +65,9 @@ for (let k = 2; k < rows.length - 2; k++) {
   if (p.v < 0.5 && r.v > 8) issues.push([r.f, `snap start: 0 → ${r.v.toFixed(1)} px/frame in one frame`]);
   if (p.v > 0.8 && r.v > 0.8 && p.vx * r.vx + p.vy * r.vy < 0) issues.push([r.f, 'direction reversal']);
 }
-const restarts = rows.filter((r, k) => k > 1 && !rows[k - 1].cut && !moving(rows[k - 1]) && moving(r)).map((r) => r.f);
+// motion beginning from rest inside a shot (not in the first frames after a cut, where starting from rest is a choice)
+const sinceCut = (k) => { let n = 0; while (k - 1 - n >= 0 && !rows[k - 1 - n].cut) n++; return k - 1 - n >= 0 ? n : Infinity; };
+const restarts = rows.filter((r, k) => k > 1 && sinceCut(k) > 3 && !moving(rows[k - 1]) && moving(r)).map((r) => r.f);
 const peaks = {};
 for (const r of rows) if (!r.cut && (!peaks[r.seg] || r.v > peaks[r.seg].v)) peaks[r.seg] = r;
 
