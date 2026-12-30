@@ -21,6 +21,13 @@ Tuned from the first behaviour-eval run (3 cases × 3 runs, with vs without the 
 - Claims: an MIT licence doesn't make a tool free to run when it needs paid APIs.
 - Rendering many stills: bundle once and render from the bundle.
 
+## 0.2.1 — 2026-12-30
+
+From the review of the three DailyJobMatch films.
+
+- Big text only: designed text at ≥ ~56 px on a 1080-wide frame; no small corner tags, licence or stack lines, sublines or counters; list every text element before delivering.
+- Pacing: ask about length instead of assuming 15–25 s; headlines ≥ 3 s, end card ≥ 4 s, calm camera; lengthen by showing more of the product, not by stretching.
+
 ## 0.1.0 — 2026-12-30
 
 First release: the promo-video workflow (taste capture, groundwork, motion studies, concepts, QA, review package, iteration), references on motion craft, Remotion + SVG rendering, QA and platforms, a case study, QA scripts and Remotion templates (camera rig, SVG scene).

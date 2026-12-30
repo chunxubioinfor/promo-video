@@ -17,7 +17,7 @@ Taste mismatches waste whole rounds. Before writing code:
 - Look for saved preferences from earlier projects (memory files, notes in a previous video project) and reuse them instead of re-asking.
 - Ask for references or a quick choice between concrete directions (cozy indie trailer / editorial design film / developer-first launch …). Offer visual options, not abstract adjectives.
 - Write down what they explicitly like and dislike as you go. This list is sacred across rounds (see §7).
-- Pin the delivery format in your plan, so nothing gets designed for the wrong frame. State it in your first reply, even one that mostly asks questions. Defaults when they don't say: LinkedIn feed → 4:5 at 1080×1350, ~15–25 s, H.264, silent-first, a 60 fps master plus 30 fps; Xiaohongshu → 3:4 at 1080×1440 images; Reels/Shorts → 9:16 at 1080×1920 (`references/platforms.md`).
+- Pin the delivery format in your plan, so nothing gets designed for the wrong frame. State it in your first reply, even one that mostly asks questions. Defaults when they don't say: LinkedIn feed → 4:5 at 1080×1350, H.264, silent-first, a 60 fps master plus 30 fps; Xiaohongshu → 3:4 at 1080×1440 images; Reels/Shorts → 9:16 at 1080×1920 (`references/platforms.md`). Ask about length rather than assuming short: 20-second cuts felt rushed to a reviewer who then preferred about a minute per film, with calm camera moves, real holds and more of the product shown (not the same beats stretched).
 
 ## 2. Study the real assets
 

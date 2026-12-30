@@ -32,7 +32,7 @@ Treat the camera as a physical object with position, zoom and velocity, not as a
 - Every shot has one clear subject. Measure real subject coordinates from the artwork (a tower, a vehicle's path, a landmark, a seasonal grove) and frame them; never aim at arbitrary normalised coordinates.
 - Alternate establishing, medium and detail shots. Detail shots sell craftsmanship; wides sell scale.
 - Moving subjects: read their path from the asset (e.g. an SVG `animateMotion` path) and follow deterministically, looking slightly ahead of the subject.
-- Give one or two delightful details time to be noticed (1.5–3 s); a parade of everything at 1.6 s each reads as a catalogue.
+- Give one or two delightful details time to be noticed (1.5–3 s); a parade of everything at 1.6 s each reads as a catalogue. Keep every headline on screen ≥ ~3 s and hold the end card ≥ ~4 s; what feels calm while you build it usually plays fast to a first-time viewer.
 
 ## 4. Cuts and transitions
 
@@ -57,7 +57,7 @@ What to avoid: fades through an empty background, mask wipes that reveal a flat 
 
 ## 6. Typography in motion
 
-- Very little text. The art tells the story; copy names the idea in a few words.
+- Very little text, and all of it big. The art tells the story; copy names the idea in a few words. Designed text (headlines, key numbers, the name) at ≥ ~56 px on a 1080-wide frame; no small corner tags ("BEFORE", "NEW"), licence or tech-stack lines, sublines under headlines, captions or small counters. Reviewers find them distracting and ask for them to be removed every round; licence, stack and links belong in the post text. Product UI shown on screen (cards, emails, graphs) is imagery: zoom in when its text matters. Before delivering, list every text element with its on-screen size.
 - Vary entrances to suit each moment (settled from frame 0, cut in with the scene, set down word by word, typed with a caret). One identical clip-up reveal for every line is a template smell.
 - Exits must complete before the next shot: a clipped line leaving a sliver of glyphs for a frame or two looks like a glitch in stills. Fade while clipping.
 - Never let outgoing and incoming headlines overlap.

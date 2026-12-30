@@ -34,7 +34,8 @@ export const __cams = (frame: number) => {
 ## Viewer checks (judgement)
 
 - **First 1–2 seconds**: would someone stop scrolling? Is the subject large and the idea readable by ~2 s?
-- **Phone size**: view frames at ~400 px wide. Is every line of text readable? Is it clear of platform overlays?
+- **Phone size**: view frames at ~400 px wide. Is every line of text readable? Is it clear of platform overlays? Any designed text under ~56 px (on 1080 wide) should be enlarged or deleted.
+- **Pace**: is each headline up ≥ 3 s and does the camera stay calm (≤ ~6 px/frame at 30 fps for most moves)? If a stage feels rushed, give it a hold or show more of the product, don't speed the rest.
 - **Comprehension**: would someone who has never heard of the project understand what it does?
 - **Rhythm**: a mix of holds, reveals, quick cuts and slower exploration — not one tempo.
 - **AI smell**: compare against `motion-craft.md` §9. Two smells → rethink the sequence.
