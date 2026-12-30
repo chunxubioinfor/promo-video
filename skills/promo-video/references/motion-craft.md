@@ -25,7 +25,9 @@ Treat the camera as a physical object with position, zoom and velocity, not as a
 - **Speed budget**: keep the frame centre under ~12 px/frame at 30 fps (≈6 at 60 fps) unless a fast move is a deliberate punch. Detailed artwork (windows, tiny props) strobes first; flat diagrams with large shapes tolerate somewhat more (~15). Plan big distances as a pull-back, travel at a wide zoom, then push in — instead of panning at high zoom.
 - **Deliberately frantic motion** (an endless scroll, a whip pan): keep the per-frame step under half the spacing of repeating elements (cards, rows, windows), or the eye reads them as running backwards; check with a frame strip at the peak speed. A short temporal-blur sample at the fastest frames tells you whether it reads as speed or as strobing.
 - **Motivation**: the camera moves because it follows something (a boat, a growing building, a lot that matters) or reveals something. If you can't say why it moves, hold.
-- **Stillness is contrast**: brief holds make the moves read. Don't animate every second.
+- **Stillness is contrast**: brief holds make the moves read. Don't animate every second. Keep long holds alive with a very slow push-in or a blinking caret, so they read as calm rather than frozen.
+- **Turning back** (down a list, then up again): keep the zoom moving through the turn so the camera never stops dead.
+- **Lengthening a liked film**: don't time-stretch it and don't pad it with new scenes. Change the shape of each beat (single flicks before a fast fling, a slow reading pass over the payoff), show more of the real product (a second example that explains by contrast, each item read in turn), and give each headline a long hold. Long films stay under the speed budget by cutting between stage shots rather than travelling far.
 
 ## 3. Shots and subjects
 
@@ -63,6 +65,8 @@ What to avoid: fades through an empty background, mask wipes that reveal a flat 
 - Never let outgoing and incoming headlines overlap.
 - Text over a background that changes brightness (night → day): flip its colour in ~0.1 s at the moment the background passes mid-grey. A slow colour mix crosses the background's own value and goes grey-on-grey for half a second.
 - An object that turns into a different-looking one in place (a white card becoming a dark card) should be revealed: the new one is there at once and the old one fades off it in ~0.2 s. A slow two-way crossfade reads as grey mush.
+- Headlines over busy art: put a band of the background's own colour behind the type (solid, with a short feathered edge). A long gradient turns into a murky stripe over dark content.
+- Data panels (score bars, tables) obey the big-text rule by zooming in on the panel, not by shrinking its labels.
 - Text stays out of platform overlay zones (see `platforms.md`); art may extend there.
 
 ## 7. Composition in vertical formats

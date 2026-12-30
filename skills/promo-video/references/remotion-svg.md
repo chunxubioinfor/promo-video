@@ -33,7 +33,7 @@ Practical gotchas met while rendering animated SVG artwork (with native SMIL ani
 
 ## Stills and parallel renders
 
-- For many stills (thumbnails, contact frames, image sets), bundle once (`npx remotion bundle`) and render every still from that bundle with `--bundle-dir`/`serveUrl`, or write one script that renders them all. Launching many `remotion still` commands in parallel re-bundles each time and fills the log with webpack cache warnings.
+- For many stills (thumbnails, contact frames, image sets), bundle once (`npx remotion bundle`) and pass the bundle folder in place of the entry file (`npx remotion bundle src/index.ts --out-dir build && npx remotion still build <id> out/f.png --frame=120`), or write one script that renders them all. Launching many `remotion still` commands in parallel re-bundles each time and fills the log with webpack cache warnings.
 
 ## Performance
 
@@ -47,6 +47,11 @@ Practical gotchas met while rendering animated SVG artwork (with native SMIL ani
 - Record the rectangle of the region you'll animate inside the page, then overlay the live animated asset exactly there so the page looks real and alive.
 - A static capture's own numbers go stale; cover them with the live overlay, or recapture before the final render.
 - Don't fake product UI. Crop away navigation chrome you don't need instead of redrawing it.
+
+## Helper scripts
+
+- Run the QA scripts from the Remotion project root (or set `PROJECT=`), so `scripts/env.sh` can find Remotion's bundled ffmpeg. Keep helpers plain bash and Python stdlib: on macOS the default shell is zsh, where `set -- $var` does not split words, and PIL is often missing.
+- On a synced folder (iCloud Desktop), recreating output folders can leave "name 2" duplicates; write QA output to stable paths and overwrite.
 
 ## Encoding
 

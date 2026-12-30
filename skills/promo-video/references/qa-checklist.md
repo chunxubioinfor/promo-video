@@ -40,6 +40,7 @@ export const __cams = (frame: number) => {
 - **Rhythm**: a mix of holds, reveals, quick cuts and slower exploration — not one tempo.
 - **AI smell**: compare against `motion-craft.md` §9. Two smells → rethink the sequence.
 - **Claims**: every on-screen claim is true in the repo (versions, counts, "free", "daily").
+- **Text inventory**: a table of every text element with its on-screen size and time on screen, in the film's notes. It makes small text and rushed headlines obvious.
 - **Ending**: name and call to action readable ≥2 s on a frame worth pausing on.
 
 ## Preserving liked parts

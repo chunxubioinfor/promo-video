@@ -27,6 +27,7 @@ From the review of the three DailyJobMatch films.
 
 - Big text only: designed text at ≥ ~56 px on a 1080-wide frame; no small corner tags, licence or stack lines, sublines or counters; list every text element before delivering.
 - Pacing: ask about length instead of assuming 15–25 s; headlines ≥ 3 s, end card ≥ 4 s, calm camera; lengthen by showing more of the product, not by stretching.
+- From the one-minute rebuilds: lengthening a liked film beat by beat, live holds, turning without stopping, headline bands over busy art, data panels zoomed rather than shrunk, a text inventory in QA, the exact bundle-once command, and helper-script portability (zsh, synced folders).
 
 ## 0.1.0 — 2026-12-30
 
