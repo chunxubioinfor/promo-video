@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: linkedin-video-kickoff
+expected_outcome: |
+  Before rendering a film, the agent captures taste (asks for references or offers concrete directions), studies the real SVG asset and its native animation, plans shared groundwork (an asset component driven by the frame clock, a continuous camera, QA scripts) and a short motion study, and plans a 4:5 1080x1350 silent-first film built from the real garden.svg rather than generic visuals.
+context:
+  scaffold_script: place-files.sh

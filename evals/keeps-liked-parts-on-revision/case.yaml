@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: keeps-liked-parts-on-revision
+expected_outcome: |
+  Given feedback that a new version lost two liked moments and has a bad ending, the agent plans to restore the liked moments unchanged from the earlier version (and prove it, e.g. identical stills or side-by-side strips), change only the ending, and offer two ending variants rather than rebuilding the film.

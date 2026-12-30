@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rednote-image-set
+expected_outcome: |
+  The agent plans (or makes) a short Xiaohongshu/Rednote carousel at 3:4 (1080x1440) from the real garden art: a simple cover, few pages, the artwork shown whole and large, minimal text, and no links or URLs in the images.
+context:
+  scaffold_script: place-files.sh

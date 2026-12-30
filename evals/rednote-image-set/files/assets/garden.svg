@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe8ff"/><stop offset="1" stop-color="#f7fbff"/></linearGradient></defs>
+  <rect width="900" height="300" fill="url(#sky)"/>
+  <rect y="230" width="900" height="70" fill="#8fcf6b"/>
+  <g id="flowers">
+    <g transform="translate(120 230)"><rect x="-2" y="-60" width="4" height="60" fill="#4a8f3a"/><circle cy="-64" r="12" fill="#f472b6"><animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="3s" repeatCount="indefinite"/></circle></g>
+    <g transform="translate(300 230)"><rect x="-2" y="-110" width="4" height="110" fill="#4a8f3a"/><circle cy="-114" r="16" fill="#fbbf24"><animateTransform attributeName="transform" type="rotate" values="5;-5;5" dur="3.4s" repeatCount="indefinite"/></circle></g>
+    <g transform="translate(520 230)"><rect x="-2" y="-40" width="4" height="40" fill="#4a8f3a"/><circle cy="-44" r="9" fill="#a78bfa"/></g>
+    <g transform="translate(720 230)"><rect x="-2" y="-150" width="4" height="150" fill="#4a8f3a"/><circle cy="-154" r="20" fill="#f87171"><animateTransform attributeName="transform" type="rotate" values="-4;4;-4" dur="4s" repeatCount="indefinite"/></circle></g>
+  </g>
+  <g id="bee"><circle r="5" fill="#111827"/><animateMotion path="M120 160 C 220 60, 420 60, 720 70 S 300 200, 120 160" dur="8s" repeatCount="indefinite"/></g>
+</svg>
